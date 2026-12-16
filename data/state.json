@@ -1,18 +1,1 @@
-{
-  "elvia:7cb00d3a20ebdd0a8fdd326ce35c980a": {
-    "id": "elvia:7cb00d3a20ebdd0a8fdd326ce35c980a",
-    "source": "Elvia",
-    "kommune": "Fredrikstad",
-    "kommunenr": "3107",
-    "area": "X2396 – Gressvik",
-    "customers": 1,
-    "planned": true,
-    "status": "deenergized",
-    "cause": "Planned",
-    "start_ms": 1797404400000,
-    "end_ms": 1797429600000,
-    "lat": 59.2337541841609,
-    "lon": 10.903397393787422,
-    "first_seen": "2026-12-16T07:57:45+00:00"
-  }
-}
+{}
