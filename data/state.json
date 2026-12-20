@@ -1,18 +1,1 @@
-{
-  "elvia:1910e10737b348c0cb86b072821967c9": {
-    "id": "elvia:1910e10737b348c0cb86b072821967c9",
-    "source": "Elvia",
-    "kommune": "Fredrikstad",
-    "kommunenr": "3107",
-    "area": "X2207 – Engelsviken",
-    "customers": 15,
-    "planned": false,
-    "status": "deenergized",
-    "cause": "Unplanned",
-    "start_ms": 1797721307000,
-    "end_ms": 1797734267000,
-    "lat": 59.26180795756108,
-    "lon": 10.753150182298622,
-    "first_seen": "2026-12-19T23:32:56+00:00"
-  }
-}
+{}
